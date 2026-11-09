@@ -1,4 +1,4 @@
-# Our Roadmap — Mind X Associates
+# Roadmap — Mind X Associates
 
 Public roadmap of the Mind X Associates psychotherapy collective, live at
 https://projects.mindx.us/roadmap/
