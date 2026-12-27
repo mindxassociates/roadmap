@@ -1,7 +1,7 @@
 # Roadmap — Mind X Associates
 
 Public roadmap of the Mind X Associates psychotherapy collective, live at
-https://projects.mindx.us/roadmap/
+https://app.mindx.us/roadmap/
 
 This page is a full-page iframe embed of the Public Roadmap web app
 (Apps Script, "Public Roadmap" project). The app reads the practice's
